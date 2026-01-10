@@ -4,7 +4,7 @@ import { Route, Routes } from 'react-router-dom'
 import Login from './pages/Login'
 import ProtectedRoute from './components/ProtectedRoute'
 import Dashboard from './pages/Dashboard'
-import Signup from './pages/Signup'
+import Signup from "./pages/Signup_temp"
 
 const App = () => {
   return (
